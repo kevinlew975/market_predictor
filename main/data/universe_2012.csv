@@ -1,0 +1,501 @@
+ticker,company,sector,cik,sec_name,match,score
+MMM,3M Co.,Industrials,66740,3M CO,current_ticker,1.0
+ABT,Abbott Laboratories,Health Care,1800,ABBOTT LABORATORIES,current_ticker,1.0
+ANF,Abercrombie & Fitch Company A,Consumer Discretionary,1018840,ABERCROMBIE & FITCH CO /DE/,current_ticker,0.95
+ACE,ACE Limited,Financials,896159,ACE Ltd,exact_name,1.0
+ACN,Accenture,Information Technology,1467373,Accenture plc,current_ticker,1.0
+ADBE,Adobe Systems Inc,Information Technology,796343,ADOBE SYSTEMS INC,current_ticker,1.0
+ADT,ADT Corp,Industrials,1546640,ADT Corp,exact_name,1.0
+AMD,Advanced Micro Devices,Information Technology,2488,ADVANCED MICRO DEVICES INC,current_ticker,1.0
+AES,AES Corp,Utilities,874761,AES CORP,exact_name,1.0
+AET,Aetna Inc,Health Care,1122304,AETNA INC /PA/,exact_name,1.0
+AFL,AFLAC Inc,Financials,4977,AFLAC INC,current_ticker,1.0
+A,Agilent Technologies Inc,Health Care,1090872,AGILENT TECHNOLOGIES INC,current_ticker,1.0
+GAS,AGL Resources Inc.,Utilities,1004155,AGL RESOURCES INC,exact_name,1.0
+APD,Air Products & Chemicals Inc,Materials,2969,AIR PRODUCTS & CHEMICALS INC /DE/,current_ticker,1.0
+ARG,Airgas Inc,Materials,804212,AIRGAS INC,exact_name,1.0
+AKAM,Akamai Technologies Inc,Information Technology,1086222,AKAMAI TECHNOLOGIES INC,current_ticker,1.0
+AA,Alcoa Inc,Materials,4281,ALCOA INC,exact_name,1.0
+ALXN,Alexion Pharmaceuticals,Health Care,899866,ALEXION PHARMACEUTICALS INC,exact_name,1.0
+ATI,Allegheny Technologies Inc,Materials,1018963,ALLEGHENY TECHNOLOGIES INC,current_ticker,1.0
+AGN,Allergan Inc,Health Care,850693,ALLERGAN INC,exact_name,1.0
+ALL,Allstate Corp,Financials,899051,ALLSTATE CORP,current_ticker,1.0
+ALTR,Altera Corp,Information Technology,768251,ALTERA CORP,exact_name,1.0
+MO,Altria Group Inc,Consumer Staples,764180,"ALTRIA GROUP, INC.",current_ticker,1.0
+AMZN,Amazon.com Inc,Consumer Discretionary,1018724,AMAZON COM INC,current_ticker,1.0
+AEE,Ameren Corp,Utilities,1002910,AMEREN CORP,current_ticker,1.0
+AEP,American Electric Power,Utilities,4904,AMERICAN ELECTRIC POWER CO INC,current_ticker,1.0
+AXP,American Express Co,Financials,4962,AMERICAN EXPRESS CO,current_ticker,1.0
+AIG,American Intl Group Inc,Financials,5272,AMERICAN INTERNATIONAL GROUP INC,current_ticker,1.0
+AMT,American Tower Corp A,Financials,1053507,AMERICAN TOWER CORP /MA/,current_ticker,0.93
+AMP,Ameriprise Financial,Financials,820027,AMERIPRISE FINANCIAL INC,current_ticker,1.0
+ABC,AmerisourceBergen Corp,Health Care,1140859,AMERISOURCEBERGEN CORP,exact_name,1.0
+AMGN,Amgen Inc,Health Care,318154,AMGEN INC,current_ticker,1.0
+APH,Amphenol Corp A,Industrials,820313,AMPHENOL CORP /DE/,current_ticker,0.89
+APC,Anadarko Petroleum Corp,Energy,773910,ANADARKO PETROLEUM CORP,exact_name,1.0
+ADI,Analog Devices Inc,Information Technology,6281,ANALOG DEVICES INC,current_ticker,1.0
+AON,Aon plc,Financials,315293,Aon plc,current_ticker,1.0
+APA,Apache Corporation,Energy,6769,APACHE CORP,exact_name,1.0
+AIV,Apartment Investment & Mgmt,Financials,922864,APARTMENT INVESTMENT & MANAGEMENT CO,current_ticker,0.91
+APOL,Apollo Group Inc,Consumer Discretionary,929887,APOLLO GROUP INC,exact_name,1.0
+AAPL,Apple Inc.,Information Technology,320193,APPLE INC,current_ticker,1.0
+AMAT,Applied Materials Inc,Information Technology,6951,APPLIED MATERIALS INC /DE,current_ticker,1.0
+ADM,Archer-Daniels-Midland Co,Consumer Staples,7084,ARCHER DANIELS MIDLAND CO,manual,1.0
+AIZ,Assurant Inc,Financials,1267238,ASSURANT INC,current_ticker,1.0
+T,AT&T Inc,Telecommunications Services,732717,AT&T INC.,current_ticker,1.0
+ADSK,Autodesk Inc,Information Technology,769397,AUTODESK INC,current_ticker,1.0
+ADP,Automatic Data Processing,Information Technology,8670,AUTOMATIC DATA PROCESSING INC,current_ticker,1.0
+AN,AutoNation Inc,Consumer Discretionary,350698,"AUTONATION, INC.",current_ticker,1.0
+AZO,AutoZone Inc,Consumer Discretionary,866787,AUTOZONE INC,current_ticker,1.0
+AVB,"AvalonBay Communities, Inc.",Financials,915912,AVALONBAY COMMUNITIES INC,exact_name,1.0
+AVY,Avery Dennison Corp,Industrials,8818,Avery Dennison Corp,current_ticker,1.0
+AVP,Avon Products,Consumer Staples,8868,AVON PRODUCTS INC,exact_name,1.0
+BHI,Baker Hughes Inc,Energy,808362,BAKER HUGHES INC,exact_name,1.0
+BLL,Ball Corp,Materials,9389,BALL CORP,exact_name,1.0
+BAC,Bank of America Corp,Financials,70858,BANK OF AMERICA CORP /DE/,current_ticker,1.0
+BK,The Bank of New York Mellon Corp.,Financials,1390777,Bank of New York Mellon CORP,exact_name,1.0
+BCR,Bard (C.R.) Inc.,Health Care,9892,BARD C R INC /NJ/,exact_name,1.0
+BAX,Baxter International Inc.,Health Care,10456,BAXTER INTERNATIONAL INC,current_ticker,1.0
+BBT,BB&T Corporation,Financials,92230,BB&T CORP,exact_name,1.0
+BEAM,Beam Inc.,Consumer Discretionary,789073,BEAM INC,exact_name,1.0
+BDX,Becton Dickinson,Health Care,10795,BECTON DICKINSON & CO,current_ticker,0.89
+BBBY,Bed Bath & Beyond,Consumer Discretionary,886158,BED BATH & BEYOND INC,exact_name,1.0
+BMS,Bemis Company,Materials,11199,BEMIS CO INC,exact_name,1.0
+BRK.B,Berkshire Hathaway,Financials,1067983,BERKSHIRE HATHAWAY INC,current_ticker,1.0
+BBY,Best Buy Co. Inc.,Consumer Discretionary,764478,BEST BUY CO INC,manual,1.0
+BIG,Big Lots Inc.,Consumer Discretionary,768835,BIG LOTS INC,exact_name,1.0
+BIIB,BIOGEN IDEC Inc.,Health Care,875045,BIOGEN IDEC INC.,current_ticker,1.0
+BLK,BlackRock,Financials,1364742,BlackRock Inc.,exact_name,1.0
+HRB,Block H&R,Consumer Discretionary,12659,H&R BLOCK INC,manual,1.0
+BMC,BMC Software,Information Technology,835729,BMC SOFTWARE INC,exact_name,1.0
+BA,Boeing Company,Industrials,12927,BOEING CO,current_ticker,1.0
+BWA,BorgWarner,Consumer Discretionary,908255,BORGWARNER INC,current_ticker,1.0
+BXP,Boston Properties,Financials,1037540,BOSTON PROPERTIES INC,current_ticker,1.0
+BSX,Boston Scientific,Health Care,885725,BOSTON SCIENTIFIC CORP,current_ticker,1.0
+BMY,Bristol-Myers Squibb,Health Care,14272,BRISTOL MYERS SQUIBB CO,current_ticker,1.0
+BRCM,Broadcom Corporation,Information Technology,1054374,BROADCOM CORP,exact_name,1.0
+BF.B,Brown-Forman Corporation,Consumer Staples,14693,BROWN FORMAN CORP,current_ticker,1.0
+CHRW,C. H. Robinson Worldwide,Industrials,1043277,C H ROBINSON WORLDWIDE INC,current_ticker,1.0
+CA,"CA, Inc.",Information Technology,356028,"CA, INC.",exact_name,1.0
+CVC,Cablevision Systems Corp.,Consumer Discretionary,1053112,CABLEVISION SYSTEMS CORP /NY,exact_name,1.0
+COG,Cabot Oil & Gas,Energy,858470,CABOT OIL & GAS CORP,exact_name,1.0
+CAM,Cameron International Corp.,Energy,941548,CAMERON INTERNATIONAL CORP,exact_name,1.0
+CPB,Campbell Soup,Consumer Staples,16732,CAMPBELL SOUP CO,current_ticker,1.0
+COF,Capital One Financial,Financials,927628,CAPITAL ONE FINANCIAL CORP,current_ticker,1.0
+CAH,Cardinal Health Inc.,Health Care,721371,CARDINAL HEALTH INC,current_ticker,1.0
+CFN,Carefusion,Health Care,1457543,CAREFUSION Corp,exact_name,1.0
+KMX,Carmax Inc,Consumer Discretionary,1170010,CARMAX INC,current_ticker,1.0
+CCL,Carnival Corp.,Consumer Discretionary,815097,CARNIVAL CORP,current_ticker,1.0
+CAT,Caterpillar Inc.,Industrials,18230,CATERPILLAR INC,current_ticker,1.0
+CBG,CBRE Group,Financials,1138118,"CBRE GROUP, INC.",exact_name,1.0
+CBS,CBS Corp.,Consumer Discretionary,813828,CBS CORP,exact_name,1.0
+CELG,Celgene Corp.,Health Care,816284,CELGENE CORP /DE/,exact_name,1.0
+CNP,CenterPoint Energy,Utilities,1130310,CENTERPOINT ENERGY INC,current_ticker,1.0
+CTL,CenturyLink Inc,Telecommunications Services,18926,"CENTURYLINK, INC",exact_name,1.0
+CERN,Cerner,Health Care,804753,CERNER CORP /MO/,exact_name,1.0
+CF,CF Industries Holdings Inc,Materials,1324404,"CF Industries Holdings, Inc.",current_ticker,1.0
+SCHW,Charles Schwab,Financials,316709,SCHWAB CHARLES CORP,manual,1.0
+CHK,Chesapeake Energy,Energy,895126,CHESAPEAKE ENERGY CORP,exact_name,1.0
+CVX,Chevron Corp.,Energy,93410,CHEVRON CORP,current_ticker,1.0
+CMG,Chipotle Mexican Grill,Consumer Discretionary,1058090,CHIPOTLE MEXICAN GRILL INC,current_ticker,1.0
+CB,Chubb Corp.,Financials,20171,CHUBB CORP,exact_name,1.0
+CI,CIGNA Corp.,Health Care,701221,CIGNA CORP,exact_name,1.0
+CINF,Cincinnati Financial,Financials,20286,CINCINNATI FINANCIAL CORP,current_ticker,1.0
+CTAS,Cintas Corporation,Industrials,723254,CINTAS CORP,current_ticker,1.0
+CSCO,Cisco Systems,Information Technology,858877,"CISCO SYSTEMS, INC.",current_ticker,1.0
+C,Citigroup Inc.,Financials,831001,CITIGROUP INC,current_ticker,1.0
+CTXS,Citrix Systems,Information Technology,877890,CITRIX SYSTEMS INC,exact_name,1.0
+CLF,Cliffs Natural Resources,Materials,764065,CLIFFS NATURAL RESOURCES INC.,current_ticker,1.0
+CLX,The Clorox Company,Consumer Staples,21076,CLOROX CO /DE/,current_ticker,1.0
+CME,CME Group Inc.,Financials,1156375,CME GROUP INC.,current_ticker,1.0
+CMS,CMS Energy,Utilities,811156,CMS ENERGY CORP,current_ticker,1.0
+COH,Coach Inc.,Consumer Discretionary,1116132,COACH INC,exact_name,1.0
+KO,Coca Cola Co.,Consumer Staples,21344,COCA COLA CO,current_ticker,1.0
+CCE,Coca-Cola Enterprises,Consumer Staples,1491675,"COCA-COLA ENTERPRISES, INC.",exact_name,1.0
+CTSH,Cognizant Technology Solutions,Information Technology,1058290,COGNIZANT TECHNOLOGY SOLUTIONS CORP,current_ticker,1.0
+CL,Colgate-Palmolive,Consumer Staples,21665,COLGATE PALMOLIVE CO,current_ticker,1.0
+CMCSA,Comcast Corp.,Consumer Discretionary,1166691,COMCAST CORP,current_ticker,1.0
+CMA,Comerica Inc.,Financials,28412,COMERICA INC /NEW/,exact_name,1.0
+CSC,Computer Sciences Corp.,Information Technology,23082,COMPUTER SCIENCES CORP,exact_name,1.0
+CAG,ConAgra Foods Inc.,Consumer Staples,23217,CONAGRA FOODS INC /DE/,current_ticker,1.0
+COP,ConocoPhillips,Energy,1163165,CONOCOPHILLIPS,current_ticker,1.0
+CNX,CONSOL Energy Inc.,Energy,1070412,CONSOL Energy Inc,current_ticker,1.0
+ED,Consolidated Edison,Utilities,1047862,CONSOLIDATED EDISON INC,current_ticker,1.0
+STZ,Constellation Brands,Consumer Staples,16918,"CONSTELLATION BRANDS, INC.",current_ticker,1.0
+GLW,Corning Inc.,Industrials,24741,CORNING INC /NY,current_ticker,1.0
+COST,Costco Co.,Consumer Staples,909832,COSTCO WHOLESALE CORP /NEW,manual,1.0
+CVH,Coventry Health Care Inc.,Health Care,1054833,COVENTRY HEALTH CARE INC,exact_name,1.0
+COV,Covidien plc,Health Care,1385187,Covidien plc,exact_name,1.0
+CCI,Crown Castle International Corp.,Telecommunications Services,1051470,CROWN CASTLE INTERNATIONAL CORP,current_ticker,1.0
+CSX,CSX Corp.,Industrials,277948,CSX CORP,current_ticker,1.0
+CMI,Cummins Inc.,Industrials,26172,CUMMINS INC,current_ticker,1.0
+CVS,CVS Caremark Corp.,Consumer Staples,64803,CVS CAREMARK CORP,current_ticker,1.0
+DHI,D. R. Horton,Consumer Discretionary,882184,HORTON D R INC /DE/,current_ticker,0.6
+DHR,Danaher Corp.,Industrials,313616,DANAHER CORP /DE/,current_ticker,1.0
+DRI,Darden Restaurants,Consumer Discretionary,940944,DARDEN RESTAURANTS INC,current_ticker,1.0
+DVA,DaVita Inc.,Health Care,927066,DAVITA HEALTHCARE PARTNERS INC.,manual,1.0
+DF,Dean Foods,Consumer Staples,931336,DEAN FOODS CO,exact_name,1.0
+DE,Deere & Co.,Industrials,315189,DEERE & CO,current_ticker,1.0
+DELL,Dell Inc.,Information Technology,826083,DELL INC,exact_name,1.0
+DLPH,Delphi Automotive,Consumer Discretionary,1521332,Delphi Automotive PLC,exact_name,1.0
+DNR,Denbury Resources Inc.,Energy,945764,DENBURY RESOURCES INC,exact_name,1.0
+XRAY,Dentsply International,Health Care,818479,DENTSPLY INTERNATIONAL INC /DE/,current_ticker,1.0
+DVN,Devon Energy Corp.,Energy,1090012,DEVON ENERGY CORP/DE,current_ticker,1.0
+DO,Diamond Offshore Drilling,Energy,949039,DIAMOND OFFSHORE DRILLING INC,exact_name,1.0
+DTV,DirecTV,Consumer Discretionary,1465112,DIRECTV,exact_name,1.0
+DFS,Discover Financial Services,Financials,1393612,Discover Financial Services,exact_name,1.0
+DISCA,Discovery Communications,Consumer Discretionary,1437107,"Discovery Communications, Inc.",exact_name,1.0
+DG,Dollar General,Consumer Discretionary,29534,DOLLAR GENERAL CORP,current_ticker,1.0
+DLTR,Dollar Tree,Consumer Discretionary,935703,DOLLAR TREE INC,current_ticker,1.0
+D,Dominion Resources,Utilities,715957,DOMINION RESOURCES INC /VA/,current_ticker,1.0
+DOV,Dover Corp.,Industrials,29905,DOVER Corp,current_ticker,1.0
+DOW,Dow Chemical,Materials,29915,DOW CHEMICAL CO /DE/,exact_name,1.0
+DPS,Dr Pepper Snapple Group,Consumer Staples,1418135,"Dr Pepper Snapple Group, Inc.",exact_name,1.0
+DTE,DTE Energy Co.,Utilities,936340,DTE ENERGY CO,current_ticker,1.0
+DD,Du Pont (E.I.),Materials,30554,DUPONT E I DE NEMOURS & CO,fuzzy_name,0.61
+DUK,Duke Energy,Utilities,1326160,Duke Energy CORP,current_ticker,1.0
+DNB,Dun & Bradstreet,Industrials,1115222,DUN & BRADSTREET CORP/NW,exact_name,1.0
+ETFC,E-Trade,Financials,1015780,E TRADE FINANCIAL Corp,manual,1.0
+EMN,Eastman Chemical,Materials,915389,EASTMAN CHEMICAL CO,current_ticker,1.0
+ETN,Eaton Corp.,Industrials,1551182,Eaton Corp plc,current_ticker,1.0
+EBAY,eBay Inc.,Information Technology,1065088,EBAY INC,current_ticker,1.0
+ECL,Ecolab Inc.,Materials,31462,ECOLAB INC,current_ticker,1.0
+EIX,Edison Int'l,Utilities,827052,EDISON INTERNATIONAL,current_ticker,1.0
+EW,Edwards Lifesciences,Health Care,1099800,Edwards Lifesciences Corp,current_ticker,1.0
+EA,Electronic Arts,Information Technology,712515,ELECTRONIC ARTS INC.,exact_name,1.0
+EMC,EMC Corp.,Information Technology,790070,EMC CORP,exact_name,1.0
+EMR,Emerson Electric,Industrials,32604,EMERSON ELECTRIC CO,current_ticker,1.0
+ESV,Ensco plc,Energy,314808,Ensco plc,exact_name,1.0
+ETR,Entergy Corp.,Utilities,65984,ENTERGY CORP /DE/,current_ticker,1.0
+EOG,EOG Resources,Energy,821189,EOG RESOURCES INC,current_ticker,1.0
+EQT,EQT Corporation,Utilities,33213,EQT Corp,current_ticker,1.0
+EFX,Equifax Inc.,Financials,33185,EQUIFAX INC,current_ticker,1.0
+EQR,Equity Residential,Financials,906107,EQUITY RESIDENTIAL,exact_name,1.0
+EL,Estee Lauder Cos.,Consumer Staples,1001250,ESTEE LAUDER COMPANIES INC,current_ticker,1.0
+EXC,Exelon Corp.,Utilities,1109357,EXELON CORP,current_ticker,1.0
+EXPE,Expedia Inc.,Consumer Discretionary,1324424,"Expedia, Inc.",current_ticker,1.0
+EXPD,Expeditors Int'l,Industrials,746515,EXPEDITORS INTERNATIONAL OF WASHINGTON INC,manual,1.0
+ESRX,Express Scripts,Health Care,1532063,Express Scripts Holding Co.,exact_name,1.0
+XOM,Exxon Mobil Corp.,Energy,34088,EXXON MOBIL CORP,exact_name,1.0
+FFIV,F5 Networks,Information Technology,1048695,F5 NETWORKS INC,current_ticker,1.0
+FDO,Family Dollar Stores,Consumer Discretionary,34408,FAMILY DOLLAR STORES INC,exact_name,1.0
+FAST,Fastenal Co,Industrials,815556,FASTENAL CO,current_ticker,1.0
+FII,Federated Investors Inc.,Financials,1056288,FEDERATED INVESTORS INC /PA/,exact_name,1.0
+FDX,FedEx Corporation,Industrials,1048911,FEDEX CORP,current_ticker,1.0
+FIS,Fidelity National Information Services,Information Technology,1136893,"Fidelity National Information Services, Inc.",current_ticker,1.0
+FITB,Fifth Third Bancorp,Financials,35527,FIFTH THIRD BANCORP,current_ticker,1.0
+FHN,First Horizon National,Financials,36966,FIRST HORIZON NATIONAL CORP,current_ticker,1.0
+FSLR,First Solar Inc,Industrials,1274494,"FIRST SOLAR, INC.",current_ticker,1.0
+FE,FirstEnergy Corp,Utilities,1031296,FIRSTENERGY CORP,current_ticker,1.0
+FISV,Fiserv Inc,Information Technology,798354,FISERV INC,current_ticker,1.0
+FLIR,FLIR Systems,Information Technology,354908,FLIR SYSTEMS INC,exact_name,1.0
+FLS,Flowserve Corporation,Industrials,30625,FLOWSERVE CORP,current_ticker,1.0
+FLR,Fluor Corp.,Industrials,1124198,FLUOR CORP,current_ticker,1.0
+FMC,FMC Corporation,Materials,37785,FMC CORP,current_ticker,1.0
+FTI,FMC Technologies Inc.,Energy,1135152,FMC TECHNOLOGIES INC,exact_name,1.0
+F,Ford Motor,Consumer Discretionary,37996,FORD MOTOR CO,current_ticker,1.0
+FRX,Forest Laboratories,Health Care,38074,FOREST LABORATORIES INC,exact_name,1.0
+FOSL,"Fossil, Inc.",Consumer Discretionary,883569,FOSSIL INC,current_ticker,1.0
+BEN,Franklin Resources,Financials,38777,FRANKLIN RESOURCES INC,current_ticker,1.0
+FCX,Freeport-McMoran Cp & Gld,Materials,831259,FREEPORT MCMORAN COPPER & GOLD INC,current_ticker,0.92
+FTR,Frontier Communications,Telecommunications Services,20520,FRONTIER COMMUNICATIONS CORP,exact_name,1.0
+GME,GameStop Corp.,Consumer Discretionary,1326380,GameStop Corp.,current_ticker,1.0
+GCI,Gannett Co.,Consumer Discretionary,39899,GANNETT CO INC /DE/,exact_name,1.0
+GPS,Gap (The),Consumer Discretionary,39911,GAP INC,exact_name,1.0
+GRMN,Garmin Ltd.,Consumer Discretionary,1121788,GARMIN LTD,current_ticker,1.0
+GD,General Dynamics,Industrials,40533,GENERAL DYNAMICS CORP,current_ticker,1.0
+GE,General Electric,Industrials,40545,GENERAL ELECTRIC CO,current_ticker,1.0
+GIS,General Mills,Consumer Staples,40704,GENERAL MILLS INC,current_ticker,1.0
+GPC,Genuine Parts,Consumer Discretionary,40987,GENUINE PARTS CO,current_ticker,1.0
+GNW,Genworth Financial Inc.,Financials,1276520,GENWORTH FINANCIAL INC,current_ticker,1.0
+GILD,Gilead Sciences,Health Care,882095,GILEAD SCIENCES INC,current_ticker,1.0
+GS,Goldman Sachs Group,Financials,886982,GOLDMAN SACHS GROUP INC,current_ticker,1.0
+GT,Goodyear Tire & Rubber,Consumer Discretionary,42582,GOODYEAR TIRE & RUBBER CO /OH/,current_ticker,1.0
+GOOG,Google Inc.,Information Technology,1288776,Google Inc.,exact_name,1.0
+GWW,Grainger (W.W.) Inc.,Industrials,277135,GRAINGER W W INC,current_ticker,1.0
+HAL,Halliburton Co.,Energy,45012,HALLIBURTON CO,current_ticker,1.0
+HOG,Harley-Davidson,Consumer Discretionary,793952,HARLEY DAVIDSON INC,current_ticker,1.0
+HAR,Harman Int'l Industries,Consumer Discretionary,800459,HARMAN INTERNATIONAL INDUSTRIES INC /DE/,exact_name,1.0
+HRS,Harris Corporation,Information Technology,202058,HARRIS CORP /DE/,exact_name,1.0
+HIG,Hartford Financial Svc.Gp.,Financials,874766,HARTFORD FINANCIAL SERVICES GROUP INC/DE,current_ticker,0.85
+HAS,Hasbro Inc.,Consumer Discretionary,46080,HASBRO INC,current_ticker,1.0
+HCP,HCP Inc.,Financials,765880,"HCP, INC.",exact_name,1.0
+HCN,Health Care REIT,Financials,766704,HEALTH CARE REIT INC /DE/,exact_name,1.0
+HNZ,Heinz (H.J.),Consumer Staples,46640,HEINZ H J CO,exact_name,1.0
+HP,Helmerich & Payne,Energy,46765,HELMERICH & PAYNE INC,current_ticker,1.0
+HES,Hess Corporation,Energy,4447,HESS CORP,exact_name,1.0
+HPQ,Hewlett-Packard,Information Technology,47217,HEWLETT PACKARD CO,current_ticker,1.0
+HD,Home Depot,Consumer Discretionary,354950,HOME DEPOT INC,current_ticker,1.0
+HON,Honeywell Int'l Inc.,Industrials,773840,HONEYWELL INTERNATIONAL INC,current_ticker,1.0
+HRL,Hormel Foods Corp.,Consumer Staples,48465,HORMEL FOODS CORP /DE/,current_ticker,1.0
+HSP,Hospira Inc.,Health Care,1274057,HOSPIRA INC,exact_name,1.0
+HST,Host Hotels & Resorts,Financials,1070750,"HOST HOTELS & RESORTS, INC.",current_ticker,1.0
+HCBK,Hudson City Bancorp,Financials,921847,HUDSON CITY BANCORP INC,exact_name,1.0
+HUM,Humana Inc.,Health Care,49071,HUMANA INC,current_ticker,1.0
+HBAN,Huntington Bancshares,Financials,49196,HUNTINGTON BANCSHARES INC/MD,current_ticker,1.0
+ITW,Illinois Tool Works,Industrials,49826,ILLINOIS TOOL WORKS INC,current_ticker,1.0
+IR,Ingersoll-Rand PLC,Industrials,1466258,Ingersoll-Rand plc,exact_name,1.0
+TEG,Integrys Energy Group Inc.,Utilities,916863,"INTEGRYS ENERGY GROUP, INC.",exact_name,1.0
+INTC,Intel Corp.,Information Technology,50863,INTEL CORP,current_ticker,1.0
+ICE,IntercontinentalExchange Inc.,Financials,1174746,INTERCONTINENTALEXCHANGE INC,exact_name,1.0
+IBM,International Bus. Machines,Information Technology,51143,INTERNATIONAL BUSINESS MACHINES CORP,current_ticker,0.83
+IFF,International Flav/Frag,Materials,51253,INTERNATIONAL FLAVORS & FRAGRANCES INC,manual,1.0
+IGT,International Game Technology,Consumer Discretionary,353944,INTERNATIONAL GAME TECHNOLOGY,exact_name,1.0
+IP,International Paper,Materials,51434,INTERNATIONAL PAPER CO /NEW/,current_ticker,1.0
+IPG,Interpublic Group,Consumer Discretionary,51644,"INTERPUBLIC GROUP OF COMPANIES, INC.",fuzzy_name,0.88
+INTU,Intuit Inc.,Information Technology,896878,INTUIT INC,current_ticker,1.0
+ISRG,Intuitive Surgical Inc.,Health Care,1035267,INTUITIVE SURGICAL INC,current_ticker,1.0
+IVZ,Invesco Ltd.,Financials,914208,Invesco Ltd.,current_ticker,1.0
+IRM,Iron Mountain Incorporated,Industrials,1020569,IRON MOUNTAIN INC,current_ticker,1.0
+JBL,Jabil Circuit,Information Technology,898293,JABIL CIRCUIT INC,current_ticker,1.0
+JEC,Jacobs Engineering Group,Industrials,52988,JACOBS ENGINEERING GROUP INC /DE/,exact_name,1.0
+JDSU,JDS Uniphase Corp.,Information Technology,912093,JDS UNIPHASE CORP /CA/,exact_name,1.0
+JNJ,Johnson & Johnson,Health Care,200406,JOHNSON & JOHNSON,current_ticker,1.0
+JCI,Johnson Controls,Consumer Discretionary,53669,JOHNSON CONTROLS INC,exact_name,1.0
+JOY,Joy Global Inc.,Industrials,801898,JOY GLOBAL INC,exact_name,1.0
+JPM,JPMorgan Chase & Co.,Financials,19617,JPMORGAN CHASE & CO,current_ticker,1.0
+JNPR,Juniper Networks,Information Technology,1043604,JUNIPER NETWORKS INC,exact_name,1.0
+K,Kellogg Co.,Consumer Staples,55067,KELLOGG CO,exact_name,1.0
+KEY,KeyCorp,Financials,91576,KEYCORP /NEW/,current_ticker,1.0
+KMB,Kimberly-Clark,Consumer Staples,55785,KIMBERLY CLARK CORP,current_ticker,1.0
+KIM,Kimco Realty,Financials,879101,KIMCO REALTY CORP,current_ticker,1.0
+KMI,Kinder Morgan,Energy,1506307,"KINDER MORGAN, INC.",current_ticker,1.0
+KLAC,KLA-Tencor Corp.,Information Technology,319201,KLA TENCOR CORP,current_ticker,1.0
+KSS,Kohl's Corp.,Consumer Discretionary,885639,KOHLS Corp,current_ticker,0.91
+KRFT,Kraft Foods Group,Consumer Staples,1545158,"Kraft Foods Group, Inc.",exact_name,1.0
+KR,Kroger Co.,Consumer Staples,56873,KROGER CO,current_ticker,1.0
+LLL,L-3 Communications Holdings,Industrials,1039101,L 3 COMMUNICATIONS CORP,exact_name,1.0
+LH,Laboratory Corp. of America Holding,Health Care,920148,LABORATORY CORP OF AMERICA HOLDINGS,current_ticker,1.0
+LRCX,Lam Research,Information Technology,707549,LAM RESEARCH CORP,current_ticker,1.0
+LM,Legg Mason,Financials,704051,"LEGG MASON, INC.",exact_name,1.0
+LEG,Leggett & Platt,Consumer Discretionary,58492,LEGGETT & PLATT INC,exact_name,1.0
+LEN,Lennar Corp.,Consumer Discretionary,920760,LENNAR CORP /NEW/,current_ticker,1.0
+LUK,Leucadia National Corp.,Financials,96223,LEUCADIA NATIONAL CORP,exact_name,1.0
+LIFE,Life Technologies,Health Care,1073431,Life Technologies Corp,exact_name,1.0
+LLY,Lilly (Eli) & Co.,Health Care,59478,LILLY ELI & CO,current_ticker,1.0
+LTD,Limited Brands Inc.,Consumer Discretionary,701985,LIMITED BRANDS INC,exact_name,1.0
+LNC,Lincoln National,Financials,59558,LINCOLN NATIONAL CORP,current_ticker,1.0
+LLTC,Linear Technology Corp.,Information Technology,791907,LINEAR TECHNOLOGY CORP /CA/,exact_name,1.0
+LMT,Lockheed Martin Corp.,Industrials,936468,LOCKHEED MARTIN CORP,current_ticker,1.0
+L,Loews Corp.,Financials,60086,LOEWS CORP,current_ticker,1.0
+LO,Lorillard Inc.,Consumer Staples,1424847,"LORILLARD, INC.",exact_name,1.0
+LOW,Lowe's Cos.,Consumer Discretionary,60667,LOWES COMPANIES INC,current_ticker,0.91
+LSI,LSI Corporation,Information Technology,703360,LSI CORP,exact_name,1.0
+LYB,LyondellBasell,Materials,1489393,LyondellBasell Industries N.V.,current_ticker,0.65
+MTB,M&T Bank Corp.,Financials,36270,M&T BANK CORP,current_ticker,1.0
+M,Macy's Inc.,Consumer Discretionary,794367,"Macy's, Inc.",current_ticker,1.0
+MRO,Marathon Oil Corp.,Energy,101778,MARATHON OIL CORP,exact_name,1.0
+MPC,Marathon Petroleum,Energy,1510295,Marathon Petroleum Corp,current_ticker,1.0
+MAR,Marriott Int'l.,Consumer Discretionary,1048286,MARRIOTT INTERNATIONAL INC /MD/,current_ticker,1.0
+MMC,Marsh & McLennan,Financials,62709,"MARSH & MCLENNAN COMPANIES, INC.",exact_name,1.0
+MAS,Masco Corp.,Industrials,62996,MASCO CORP /DE/,current_ticker,1.0
+MA,Mastercard Inc.,Information Technology,1141391,MASTERCARD INC,current_ticker,1.0
+MAT,Mattel Inc.,Consumer Discretionary,63276,MATTEL INC /DE/,current_ticker,1.0
+MKC,McCormick & Co.,Consumer Staples,63754,MCCORMICK & CO INC,current_ticker,1.0
+MCD,McDonald's Corp.,Consumer Discretionary,63908,MCDONALDS CORP,current_ticker,0.95
+MHP,McGraw-Hill,Consumer Discretionary,64040,MCGRAW-HILL COMPANIES INC,exact_name,1.0
+MCK,McKesson Corp.,Health Care,927653,MCKESSON CORP,current_ticker,1.0
+MJN,Mead Johnson,Consumer Staples,1452575,Mead Johnson Nutrition Co,fuzzy_name,0.71
+MWV,MeadWestvaco Corporation,Materials,1159297,MEADWESTVACO Corp,exact_name,1.0
+MDT,Medtronic Inc.,Health Care,64670,MEDTRONIC INC,exact_name,1.0
+MRK,Merck & Co.,Health Care,310158,Merck & Co. Inc.,current_ticker,1.0
+MET,MetLife Inc.,Financials,1099219,METLIFE INC,current_ticker,1.0
+PCS,MetroPCS Communications Inc.,Telecommunications Services,1283699,METROPCS COMMUNICATIONS INC,exact_name,1.0
+MCHP,Microchip Technology,Information Technology,827054,MICROCHIP TECHNOLOGY INC,current_ticker,1.0
+MU,Micron Technology,Information Technology,723125,MICRON TECHNOLOGY INC,current_ticker,1.0
+MSFT,Microsoft Corp.,Information Technology,789019,MICROSOFT CORP,current_ticker,1.0
+MOLX,Molex Inc.,Information Technology,67472,MOLEX INC,exact_name,1.0
+TAP,Molson Coors Brewing Company,Consumer Staples,24545,MOLSON COORS BREWING CO,current_ticker,1.0
+MDLZ,Mondelez International,Consumer Staples,1103982,"Mondelez International, Inc.",current_ticker,1.0
+MON,Monsanto Co.,Materials,1110783,MONSANTO CO /NEW/,exact_name,1.0
+MNST,Monster Beverage,Consumer Staples,865752,Monster Beverage Corp,current_ticker,1.0
+MCO,Moody's Corp,Financials,1059556,MOODYS CORP /DE/,current_ticker,0.92
+MS,Morgan Stanley,Financials,895421,MORGAN STANLEY,current_ticker,1.0
+MOS,The Mosaic Company,Materials,1285785,MOSAIC CO,current_ticker,1.0
+MSI,Motorola Solutions Inc.,Information Technology,68505,"Motorola Solutions, Inc.",current_ticker,1.0
+MUR,Murphy Oil,Energy,717423,MURPHY OIL CORP /DE,current_ticker,1.0
+MYL,Mylan Inc.,Health Care,69499,MYLAN INC.,exact_name,1.0
+NBR,Nabors Industries Ltd.,Energy,1163739,NABORS INDUSTRIES LTD,current_ticker,1.0
+NDAQ,NASDAQ OMX Group,Financials,1120193,"NASDAQ OMX GROUP, INC.",current_ticker,1.0
+NOV,National Oilwell Varco Inc.,Energy,1021860,NATIONAL OILWELL VARCO INC,current_ticker,1.0
+NTAP,NetApp,Information Technology,1002047,"NetApp, Inc.",current_ticker,1.0
+NFLX,NetFlix Inc.,Information Technology,1065280,NETFLIX INC,current_ticker,1.0
+NWL,Newell Rubbermaid Co.,Consumer Discretionary,814453,NEWELL RUBBERMAID INC,current_ticker,1.0
+NFX,Newfield Exploration Co,Energy,912750,NEWFIELD EXPLORATION CO /DE/,exact_name,1.0
+NEM,Newmont Mining Corp. (Hldg. Co.),Materials,1164727,NEWMONT MINING CORP /DE/,current_ticker,0.85
+NWSA,News Corporation,Consumer Discretionary,1564708,NEWS CORP,current_ticker,1.0
+NEE,NextEra Energy Resources,Utilities,753308,NEXTERA ENERGY INC,current_ticker,0.74
+NKE,NIKE Inc.,Consumer Discretionary,320187,NIKE INC,current_ticker,1.0
+NI,NiSource Inc.,Utilities,1111711,NISOURCE INC/DE,current_ticker,1.0
+NE,Noble Corp,Energy,1169055,NOBLE CORP,exact_name,1.0
+NBL,Noble Energy Inc,Energy,72207,NOBLE ENERGY INC,exact_name,1.0
+JWN,Nordstrom,Consumer Discretionary,72333,NORDSTROM INC,exact_name,1.0
+NSC,Norfolk Southern Corp.,Industrials,702165,NORFOLK SOUTHERN CORP,current_ticker,1.0
+NTRS,Northern Trust Corp.,Financials,73124,NORTHERN TRUST CORP,current_ticker,1.0
+NOC,Northrop Grumman Corp.,Industrials,1133421,NORTHROP GRUMMAN CORP /DE/,current_ticker,1.0
+NU,Northeast Utilities,Utilities,72741,NORTHEAST UTILITIES,exact_name,1.0
+NRG,NRG Energy,Utilities,1013871,"NRG ENERGY, INC.",current_ticker,1.0
+NUE,Nucor Corp.,Materials,73309,NUCOR CORP,current_ticker,1.0
+NVDA,Nvidia Corporation,Information Technology,1045810,NVIDIA CORP,current_ticker,1.0
+NYX,NYSE Euronext,Financials,1368007,NYSE Euronext,exact_name,1.0
+ORLY,O'Reilly Automotive,Consumer Discretionary,898173,O REILLY AUTOMOTIVE INC,current_ticker,1.0
+OXY,Occidental Petroleum,Energy,797468,OCCIDENTAL PETROLEUM CORP /DE/,current_ticker,1.0
+OMC,Omnicom Group,Consumer Discretionary,29989,OMNICOM GROUP INC,current_ticker,1.0
+OKE,ONEOK,Utilities,1039684,ONEOK INC /NEW/,current_ticker,1.0
+ORCL,Oracle Corp.,Information Technology,1341439,ORACLE CORP,current_ticker,1.0
+OI,Owens-Illinois Inc,Materials,812074,OWENS ILLINOIS INC /DE/,current_ticker,1.0
+PCAR,PACCAR Inc.,Industrials,75362,PACCAR INC,current_ticker,1.0
+PLL,Pall Corp.,Industrials,75829,PALL CORP,exact_name,1.0
+PH,Parker-Hannifin,Industrials,76334,PARKER HANNIFIN CORP,current_ticker,1.0
+PDCO,Patterson Companies,Health Care,891024,"PATTERSON COMPANIES, INC.",exact_name,1.0
+PAYX,Paychex Inc.,Information Technology,723531,PAYCHEX INC,current_ticker,1.0
+BTU,Peabody Energy,Energy,1064728,PEABODY ENERGY CORP,current_ticker,1.0
+JCP,Penney (J.C.),Consumer Discretionary,1166126,J C PENNEY CO INC,fuzzy_name,0.6
+PNR,Pentair Ltd.,Industrials,77360,PENTAIR LTD,current_ticker,1.0
+PBCT,People's United Bank,Financials,1378946,"People's United Financial, Inc.",fuzzy_name,0.8
+POM,Pepco Holdings Inc.,Utilities,1135971,PEPCO HOLDINGS INC,exact_name,1.0
+PEP,PepsiCo Inc.,Consumer Staples,77476,PEPSICO INC,current_ticker,1.0
+PKI,PerkinElmer,Health Care,31791,PERKINELMER INC,exact_name,1.0
+PRGO,Perrigo,Health Care,820096,PERRIGO CO,exact_name,1.0
+PETM,"PetSmart, Inc.",Consumer Discretionary,863157,PETSMART INC,exact_name,1.0
+PFE,Pfizer Inc.,Health Care,78003,PFIZER INC,current_ticker,1.0
+PCG,PG&E Corp.,Utilities,1004980,PG&E Corp,current_ticker,1.0
+PM,Philip Morris International,Consumer Staples,1413329,Philip Morris International Inc.,current_ticker,1.0
+PSX,Phillips 66,Energy,1534701,Phillips 66,current_ticker,1.0
+PNW,Pinnacle West Capital,Utilities,764622,PINNACLE WEST CAPITAL CORP,current_ticker,1.0
+PXD,Pioneer Natural Resources,Energy,1038357,PIONEER NATURAL RESOURCES CO,exact_name,1.0
+PBI,Pitney-Bowes,Industrials,78814,PITNEY BOWES INC /DE/,current_ticker,1.0
+PCL,Plum Creek Timber Co.,Financials,849213,PLUM CREEK TIMBER CO INC,exact_name,1.0
+PNC,PNC Financial Services,Financials,713676,"PNC FINANCIAL SERVICES GROUP, INC.",current_ticker,1.0
+RL,Polo Ralph Lauren Corp.,Consumer Discretionary,1037038,RALPH LAUREN CORP,current_ticker,0.83
+PPG,PPG Industries,Materials,79879,PPG INDUSTRIES INC,current_ticker,1.0
+PPL,PPL Corp.,Utilities,922224,PPL Corp,current_ticker,1.0
+PX,Praxair Inc.,Materials,884905,PRAXAIR INC,exact_name,1.0
+PCP,Precision Castparts,Industrials,79958,PRECISION CASTPARTS CORP,exact_name,1.0
+PCLN,Priceline.com Inc,Industrials,1075531,PRICELINE COM INC,exact_name,1.0
+PFG,Principal Financial Group,Financials,1126328,PRINCIPAL FINANCIAL GROUP INC,current_ticker,1.0
+PG,Procter & Gamble,Consumer Staples,80424,PROCTER & GAMBLE Co,current_ticker,1.0
+PGR,Progressive Corp.,Financials,80661,PROGRESSIVE CORP/OH/,current_ticker,1.0
+PLD,ProLogis,Financials,1045609,"Prologis, Inc.",current_ticker,1.0
+PRU,Prudential Financial,Financials,1137774,PRUDENTIAL FINANCIAL INC,current_ticker,1.0
+PEG,Public Serv. Enterprise Inc.,Utilities,788784,PUBLIC SERVICE ENTERPRISE GROUP INC,current_ticker,0.94
+PSA,Public Storage,Financials,1393311,Public Storage,current_ticker,1.0
+PHM,Pulte Homes Inc.,Consumer Discretionary,822416,PULTEGROUP INC/MI/,manual,1.0
+QEP,QEP Resources,Utilities,1108827,"QEP RESOURCES, INC.",exact_name,1.0
+PWR,Quanta Services Inc.,Industrials,1050915,QUANTA SERVICES INC,current_ticker,1.0
+QCOM,QUALCOMM Inc.,Information Technology,804328,QUALCOMM INC/DE,current_ticker,1.0
+DGX,Quest Diagnostics,Health Care,1022079,QUEST DIAGNOSTICS INC,current_ticker,1.0
+RRC,Range Resources Corp.,Energy,315852,RANGE RESOURCES CORP,current_ticker,1.0
+RTN,Raytheon Co.,Industrials,1047122,RAYTHEON CO/,exact_name,1.0
+RHT,Red Hat Inc.,Information Technology,1087423,RED HAT INC,exact_name,1.0
+RF,Regions Financial Corp.,Financials,1281761,REGIONS FINANCIAL CORP,current_ticker,1.0
+RSG,Republic Services Inc,Industrials,1060391,"REPUBLIC SERVICES, INC.",current_ticker,1.0
+RAI,Reynolds American Inc.,Consumer Staples,1275283,REYNOLDS AMERICAN INC,exact_name,1.0
+RHI,Robert Half International,Industrials,315213,HALF ROBERT INTERNATIONAL INC /DE/,manual,1.0
+ROK,Rockwell Automation Inc.,Industrials,1024478,ROCKWELL AUTOMATION INC,current_ticker,1.0
+COL,Rockwell Collins,Industrials,1137411,ROCKWELL COLLINS INC,exact_name,1.0
+ROP,Roper Industries,Industrials,882835,ROPER INDUSTRIES INC,current_ticker,1.0
+ROST,Ross Stores Inc.,Consumer Discretionary,745732,ROSS STORES INC,current_ticker,1.0
+RDC,Rowan Cos.,Energy,85408,ROWAN COMPANIES PLC,exact_name,1.0
+R,Ryder System,Industrials,85961,RYDER SYSTEM INC,current_ticker,1.0
+SWY,Safeway Inc.,Consumer Staples,86144,SAFEWAY INC,exact_name,1.0
+SAI,SAIC,Information Technology,1336920,"SAIC, Inc.",exact_name,1.0
+CRM,Salesforce.com,Information Technology,1108524,SALESFORCE COM INC,current_ticker,1.0
+SNDK,SanDisk Corporation,Information Technology,1000180,SANDISK CORP,exact_name,1.0
+SCG,SCANA Corp,Utilities,754737,SCANA CORP,exact_name,1.0
+SLB,Schlumberger Ltd.,Energy,87347,SCHLUMBERGER LTD /NV/,current_ticker,1.0
+SNI,Scripps Networks Interactive Inc.,Consumer Discretionary,1430602,"Scripps Networks Interactive, Inc.",exact_name,1.0
+STX,Seagate Technology,Information Technology,1137789,Seagate Technology plc,current_ticker,1.0
+SEE,Sealed Air Corp.(New),Materials,1012100,SEALED AIR CORP/DE,exact_name,1.0
+SRE,Sempra Energy,Utilities,1032208,SEMPRA ENERGY,current_ticker,1.0
+SHW,Sherwin-Williams,Consumer Discretionary,89800,SHERWIN WILLIAMS CO,current_ticker,1.0
+SIAL,Sigma-Aldrich,Materials,90185,SIGMA ALDRICH CORP,exact_name,1.0
+SPG,Simon Property Group Inc,Financials,1063761,SIMON PROPERTY GROUP INC /DE/,current_ticker,1.0
+SLM,SLM Corporation,Financials,1032033,SLM CORP,current_ticker,1.0
+SJM,Smucker (J.M.),Consumer Staples,91419,SMUCKER J M CO,current_ticker,1.0
+SNA,Snap-On Inc.,Consumer Discretionary,91440,SNAP-ON Inc,current_ticker,1.0
+SO,Southern Co.,Utilities,92122,SOUTHERN CO,current_ticker,1.0
+LUV,Southwest Airlines,Industrials,92380,SOUTHWEST AIRLINES CO,current_ticker,1.0
+SWN,Southwestern Energy,Energy,7332,SOUTHWESTERN ENERGY CO,exact_name,1.0
+SE,Spectra Energy Corp.,Energy,1373835,Spectra Energy Corp.,exact_name,1.0
+S,Sprint Nextel Corp.,Telecommunications Services,101830,SPRINT NEXTEL CORP,exact_name,1.0
+STJ,St Jude Medical,Health Care,203077,ST JUDE MEDICAL INC,exact_name,1.0
+SWK,Stanley Black & Decker,Consumer Discretionary,93556,"STANLEY BLACK & DECKER, INC.",current_ticker,1.0
+SPLS,Staples Inc.,Consumer Discretionary,791519,STAPLES INC,exact_name,1.0
+SBUX,Starbucks Corp.,Consumer Discretionary,829224,STARBUCKS CORP,current_ticker,1.0
+HOT,Starwood Hotels & Resorts,Consumer Discretionary,316206,"STARWOOD HOTEL & RESORTS WORLDWIDE, INC",manual,1.0
+STT,State Street Corp.,Financials,93751,STATE STREET CORP,current_ticker,1.0
+SRCL,Stericycle Inc,Industrials,861878,STERICYCLE INC,exact_name,1.0
+SYK,Stryker Corp.,Health Care,310764,STRYKER CORP,current_ticker,1.0
+STI,SunTrust Banks,Financials,750556,SUNTRUST BANKS INC,exact_name,1.0
+SYMC,Symantec Corp.,Information Technology,849399,SYMANTEC CORP,exact_name,1.0
+SYY,Sysco Corp.,Consumer Staples,96021,SYSCO CORP,exact_name,1.0
+TROW,T. Rowe Price Group,Financials,1113169,PRICE T ROWE GROUP INC,manual,1.0
+TGT,Target Corp.,Consumer Discretionary,27419,TARGET CORP,current_ticker,1.0
+TEL,TE Connectivity Ltd.,Information Technology,1385157,TE Connectivity Ltd.,current_ticker,1.0
+TE,TECO Energy,Utilities,350563,TECO ENERGY INC,exact_name,1.0
+THC,Tenet Healthcare Corp.,Health Care,70318,TENET HEALTHCARE CORP,current_ticker,1.0
+TDC,Teradata Corp.,Information Technology,816761,TERADATA CORP /DE/,current_ticker,1.0
+TER,Teradyne Inc.,Information Technology,97210,"TERADYNE, INC",current_ticker,1.0
+TSO,Tesoro Petroleum Co.,Energy,50104,TESORO CORP /NEW/,manual,1.0
+TXN,Texas Instruments,Information Technology,97476,TEXAS INSTRUMENTS INC,current_ticker,1.0
+TXT,Textron Inc.,Industrials,217346,TEXTRON INC,current_ticker,1.0
+HSY,The Hershey Company,Consumer Staples,47111,HERSHEY CO,current_ticker,1.0
+TRV,The Travelers Companies Inc.,Financials,86312,"TRAVELERS COMPANIES, INC.",current_ticker,1.0
+TMO,Thermo Fisher Scientific,Health Care,97745,THERMO FISHER SCIENTIFIC INC.,current_ticker,1.0
+TIF,Tiffany & Co.,Consumer Discretionary,98246,TIFFANY & CO,exact_name,1.0
+TWX,Time Warner Inc.,Consumer Discretionary,1105705,TIME WARNER INC.,exact_name,1.0
+TWC,Time Warner Cable Inc.,Consumer Discretionary,1377013,TIME WARNER CABLE INC.,exact_name,1.0
+TJX,TJX Companies Inc.,Consumer Discretionary,109198,TJX COMPANIES INC /DE/,current_ticker,1.0
+TMK,Torchmark Corp.,Financials,320335,TORCHMARK CORP,exact_name,1.0
+TSS,Total System Services,Information Technology,721683,TOTAL SYSTEM SERVICES INC,exact_name,1.0
+TRIP,TripAdvisor,Consumer Discretionary,1526520,"TripAdvisor, Inc.",current_ticker,1.0
+TSN,Tyson Foods,Consumer Staples,100493,TYSON FOODS INC,current_ticker,1.0
+TYC,Tyco International,Industrials,833444,TYCO INTERNATIONAL LTD,exact_name,1.0
+USB,U.S. Bancorp,Financials,36104,US BANCORP \DE\,current_ticker,0.8
+UNP,Union Pacific,Industrials,100885,UNION PACIFIC CORP,current_ticker,1.0
+UNH,United Health Group Inc.,Health Care,731766,UNITEDHEALTH GROUP INC,current_ticker,0.96
+UPS,United Parcel Service,Industrials,1090727,UNITED PARCEL SERVICE INC,current_ticker,1.0
+X,United States Steel Corp.,Materials,1163302,UNITED STATES STEEL CORP,exact_name,1.0
+UTX,United Technologies,Industrials,101829,UNITED TECHNOLOGIES CORP /DE/,exact_name,1.0
+UNM,Unum Group,Financials,5513,Unum Group,current_ticker,1.0
+URBN,Urban Outfitters,Consumer Discretionary,912615,URBAN OUTFITTERS INC,current_ticker,1.0
+VFC,V.F. Corp.,Consumer Discretionary,103379,V F CORP,current_ticker,1.0
+VLO,Valero Energy,Energy,1035002,VALERO ENERGY CORP/TX,current_ticker,1.0
+VAR,Varian Medical Systems,Health Care,203527,VARIAN MEDICAL SYSTEMS INC,exact_name,1.0
+VTR,Ventas Inc,Financials,740260,VENTAS INC,current_ticker,1.0
+VRSN,Verisign Inc.,Information Technology,1014473,VERISIGN INC/CA,current_ticker,1.0
+VZ,Verizon Communications,Telecommunications Services,732712,VERIZON COMMUNICATIONS INC,current_ticker,1.0
+VIAB,Viacom Inc.,Consumer Discretionary,1339947,Viacom Inc.,exact_name,1.0
+V,Visa Inc.,Information Technology,1403161,VISA INC.,current_ticker,1.0
+VNO,Vornado Realty Trust,Financials,899689,VORNADO REALTY TRUST,current_ticker,1.0
+VMC,Vulcan Materials,Materials,1396009,Vulcan Materials CO,current_ticker,1.0
+WMT,Wal-Mart Stores,Consumer Staples,104169,WAL MART STORES INC,current_ticker,1.0
+WAG,Walgreen Co.,Consumer Staples,104207,WALGREEN CO,exact_name,1.0
+DIS,Walt Disney Co.,Consumer Discretionary,1001039,WALT DISNEY CO/,exact_name,1.0
+WPO,Washington Post Co B,Consumer Discretionary,104889,WASHINGTON POST CO,fuzzy_name,0.94
+WM,Waste Management Inc.,Industrials,823768,WASTE MANAGEMENT INC,current_ticker,1.0
+WAT,Waters Corporation,Health Care,1000697,WATERS CORP /DE/,current_ticker,1.0
+WPI,Watson Pharmaceuticals,Health Care,884629,"Actavis, Inc.",manual,1.0
+WLP,WellPoint Inc.,Health Care,1156039,"WELLPOINT, INC",exact_name,1.0
+WFC,Wells Fargo,Financials,72971,WELLS FARGO & COMPANY/MN,current_ticker,0.85
+WDC,Western Digital,Information Technology,106040,WESTERN DIGITAL CORP,current_ticker,1.0
+WU,Western Union Co,Information Technology,1365135,Western Union CO,current_ticker,1.0
+WY,Weyerhaeuser Corp.,Financials,106535,WEYERHAEUSER CO,current_ticker,1.0
+WHR,Whirlpool Corp.,Consumer Discretionary,106640,WHIRLPOOL CORP /DE/,current_ticker,1.0
+WFM,Whole Foods Market,Consumer Staples,865436,WHOLE FOODS MARKET INC,exact_name,1.0
+WMB,Williams Cos.,Energy,107263,WILLIAMS COMPANIES INC,current_ticker,1.0
+WIN,Windstream Corporation,Telecommunications Services,1282266,WINDSTREAM CORP,exact_name,1.0
+WEC,Wisconsin Energy Corporation,Utilities,783325,WISCONSIN ENERGY CORP,current_ticker,1.0
+WPX,"WPX Energy, Inc.",Energy,1518832,"WPX ENERGY, INC.",exact_name,1.0
+WYN,Wyndham Worldwide,Consumer Discretionary,1361658,WYNDHAM WORLDWIDE CORP,exact_name,1.0
+WYNN,Wynn Resorts Ltd,Consumer Discretionary,1174922,WYNN RESORTS LTD,current_ticker,1.0
+XEL,Xcel Energy Inc,Utilities,72903,XCEL ENERGY INC,current_ticker,1.0
+XRX,Xerox Corp.,Information Technology,108772,XEROX CORP,exact_name,1.0
+XLNX,Xilinx Inc,Information Technology,743988,XILINX INC,exact_name,1.0
+XL,XL Capital,Financials,875159,XL GROUP PLC,manual,1.0
+XYL,Xylem Inc.,Industrials,1524472,Xylem Inc.,current_ticker,1.0
+YHOO,Yahoo Inc.,Information Technology,1011006,YAHOO INC,exact_name,1.0
+YUM,Yum! Brands Inc,Consumer Discretionary,1041061,YUM BRANDS INC,current_ticker,1.0
+ZMH,Zimmer Holdings,Health Care,1136869,ZIMMER HOLDINGS INC,exact_name,1.0
+ZION,Zions Bancorp,Financials,109380,ZIONS BANCORPORATION /UT/,manual,1.0

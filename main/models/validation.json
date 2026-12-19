@@ -1,0 +1,32 @@
+{
+  "chosen": "MLP 32-16",
+  "summary": {
+    "logistic (no hidden layer)": {
+      "n": 4310.25,
+      "up_rate": 0.65705,
+      "auc": 0.5463,
+      "log_loss": 0.66191,
+      "log_loss_base_rate": 0.6528,
+      "top_minus_bottom_return": 0.05321,
+      "rank_ic": 0.08108
+    },
+    "MLP 32-16": {
+      "n": 4310.25,
+      "up_rate": 0.65705,
+      "auc": 0.55032,
+      "log_loss": 0.64851,
+      "log_loss_base_rate": 0.6528,
+      "top_minus_bottom_return": 0.02067,
+      "rank_ic": 0.06149
+    },
+    "MLP 64-32, more regularized": {
+      "n": 4310.25,
+      "up_rate": 0.65705,
+      "auc": 0.54877,
+      "log_loss": 0.65078,
+      "log_loss_base_rate": 0.6528,
+      "top_minus_bottom_return": 0.02024,
+      "rank_ic": 0.05908
+    }
+  }
+}
